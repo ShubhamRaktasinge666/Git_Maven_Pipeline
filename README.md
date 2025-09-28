@@ -5,19 +5,19 @@ Special Thanks to **GenieAshwani** for code 👨‍💻
 ****Jenkins Pipeline****
 
 
-pipeline {
-    agent any
-    stages {
-        stage('Clone Repository') {
-            steps {
-                git branch: 'main', url: 'https://github.com/GenieAshwani/SB-DEMO.git'
-                sh "echo clone repo done"
-            }
-        }
-        stage('Maven Build') {
-            steps {
-                sh "mvn clean install"
-                sh "echo Maven Build Success"
+pipeline { <br>
+    agent any <br>
+    stages { <br>
+        stage('Clone Repository') { <br>
+            steps { <br>
+                git branch: 'main', url: 'https://github.com/GenieAshwani/SB-DEMO.git' <br>
+                sh "echo clone repo done" <br>
+            } <br>
+        } <br>
+        stage('Maven Build') { <br>
+            steps { <br>
+                sh "mvn clean install" <br>
+                sh "echo Maven Build Success" <br>
             }
         }
     }
