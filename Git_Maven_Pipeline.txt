@@ -1,0 +1,17 @@
+pipeline {
+    agent any
+    stages {
+        stage('Clone Repository') {
+            steps {
+                git branch: 'main', url: 'https://github.com/GenieAshwani/SB-DEMO.git'
+                sh "echo clone repo done"
+            }
+        }
+        stage('Maven Build') {
+            steps {
+                sh "mvn clean install"
+                sh "echo Maven Build Success"
+            }
+        }
+    }
+}
